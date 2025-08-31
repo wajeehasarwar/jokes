@@ -1,0 +1,37 @@
+section{
+        width: 50%;
+        margin: 170px 350px;
+        background-color: azure;
+        text-align: center;
+        place-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+    button{
+        width: 30%;
+        background-color: rgb(236, 221, 84);
+        
+    }
+    @media only screen and (max-width: 991px) and (min-width: 576px) {
+        section{
+            width: 90%;
+            margin: 90px 50px;
+        }
+        button{
+            width: 30%;
+            background-color: rgb(236, 221, 84);
+            
+        }
+
+    }
+    @media only screen and (max-width: 575px) and (min-width: 221px) {
+        section{
+            width: auto;
+            margin: 150px 0px;
+        }
+        button{
+            width: 30%;
+            background-color: rgb(236, 221, 84);
+            
+        }
+    }
